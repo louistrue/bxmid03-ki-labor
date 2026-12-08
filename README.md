@@ -4,7 +4,7 @@
 
 Colab-Notebook für den BFH-Minor BXMid03: wie ein LLM arbeitet, gemessen statt geglaubt. Claude Sonnet 5.5 und Claude Opus 5.5 über die Anthropic API, Testobjekt FZK-Haus (KIT).
 
-Inhalt: Tokens · Nächstes Token · Kontext · Prompting · Lernmodus · Denken und Modellwahl · Strukturierte Ausgabe · Tool use · Experiment Einschuss gegen Erkunden · Prüfen · Bilder · Eigener Benchmark.
+Inhalt: Tokens · Next token · Kontext · Prompting · Lernmodus · Thinking und Modellwahl · Structured output · Tool use · Experiment one-shot gegen explore · Prüfen · Bilder · Eigener Benchmark.
 
 **So startet ihr:** Badge oben anklicken, dann *Datei → Kopie in Drive speichern*. Den API-Schlüssel gibt es nur im Kurs; er wird im Notebook nie gespeichert.
 
